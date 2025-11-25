@@ -1,0 +1,13 @@
+[project]
+name = "task-4-aidd"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai-agents>=0.6.1",
+    "pypdf>=6.4.0",
+    "streamlit",
+    "openai",
+    "python-dotenv"
+]
